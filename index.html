@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kylie Cosmetics</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero">
+        <div class="content-left">
+            <h1>GLOSSY LIP KITS ARE HERE!</h1>
+            <p>Our best-selling lip kits, now with a high-shine finish. Shop the collection before it's gone.</p>
+        </div>
+        
+        <div class="signature">By Kylie Jenner</div>
+
+        <nav class="footer-nav">
+            <a href="#">cosmetics</a> | 
+            <a href="#">discover</a> | 
+            <a href="#">shade test</a> | 
+            <a href="#">orders</a>
+        </nav>
+    </div> 
+
+    <section class="cosmetics-section">
+        <h2 class="section-title">Cosmetics</h2>
+        <div class="product-container">
+            <div class="product-card">
+                <img src="./images/lip_kits.jpg.jpeg" alt="Glossy Lip Kits">
+                <p class="new-tag">NEW!</p>
+                <h3>Glossy lip kits</h3>
+                <p class="shades">Now in Six shades!</p>
+                <button class="add-btn">Add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/blush.jpg.jpeg" alt="Hybrid Blush">
+                <h3>Hybrid blush</h3>
+                <p class="shades">eight shades</p>
+                <button class="add-btn">Add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/lipstick.jpg.jpeg" alt="Matte Lipstick">
+                <h3>Matte Lipstick</h3>
+                <p class="shades">6 shades</p>
+                <button class="add-btn">Add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/product4.jpg.jpeg" alt="Skin Tint">
+                <h3>Skin tint blurring elixir</h3>
+                <p class="shades">24 shades</p>
+                <button class="add-btn">Add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/product5.jpg.jpeg" alt="Cream Blush">
+                <h3>Cream-to-powder blush</h3>
+                <p class="shades">six shades</p>
+                <button class="add-btn">Add to cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-feature">
+        <div class="feature-container">
+            <div class="feature-video">
+                <video controls poster="./images/blush.jpg.jpeg">
+                    <source src="./video/promo.mp4.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="feature-text">
+                <h2>Hybrid Blush</h2>
+                <p>The Hybrid Blush from Kylie Cosmetics comes in eight shades and features a smooth, blendable formula that combines the softness of a powder with a creamy feel.</p>
+                <div class="audio-player">
+                    <span>Listen to Review:</span>
+                    <audio controls>
+                        <source src="./audio/music.mp3.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="interactive-section">
+        <div class="quiz-box" id="survey-container">
+            <h3>Help us improve! ✨</h3>
+            <div class="survey-question">
+                <p>1. What is your favorite Kylie product?</p>
+                <div class="survey-options">
+                    <button class="survey-btn" onclick="nextQuestion(1)">Lip Kits</button>
+                    <button class="survey-btn" onclick="nextQuestion(1)">Blush</button>
+                </div>
+            </div>
+            <div class="survey-question" id="q2" style="display:none;">
+                <p>2. How often do you use our products?</p>
+                <div class="survey-options">
+                    <button class="survey-btn" onclick="nextQuestion(2)">Daily</button>
+                    <button class="survey-btn" onclick="nextQuestion(2)">Weekly</button>
+                </div>
+            </div>
+            <div class="survey-question" id="q3" style="display:none;">
+                <p>3. Would you recommend us to a friend?</p>
+                <div class="survey-options">
+                    <button class="survey-btn" onclick="finishSurvey()">Yes, definitely!</button>
+                    <button class="survey-btn" onclick="finishSurvey()">Maybe</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-box">
+            <h3>Contact Us</h3>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name">
+                <p id="nameError" class="error"></p>
+                <input type="text" id="email" placeholder="Your Email">
+                <p id="emailError" class="error"></p>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
